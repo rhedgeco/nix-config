@@ -9,7 +9,8 @@
     options.stateVersion = lib.mkOption {
       description = "set the state version for this host";
       type = with lib.types; nullOr str;
-      default = null;
+      # defaults to the last version this config was updated for
+      default = "24.05";
     };
   };
 

@@ -1,7 +1,6 @@
 { den, ... }: {
   den.hosts.x86_64-linux = {
     hedgebox = {
-      stateVersion = "24.05";
       persist = "/persist";
       includes = [
         den.aspects.grub

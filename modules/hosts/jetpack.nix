@@ -1,7 +1,6 @@
 { den, ... }: {
   den.hosts.x86_64-linux = {
     jetpack = {
-      stateVersion = "24.05";
       persist = "/persist";
       includes = [
         den.aspects.grub
