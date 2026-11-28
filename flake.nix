@@ -15,7 +15,7 @@
       inputs.home-manager.follows = "home-manager";
     };
     yoink = {
-      url = "path:./inputs/yoink";
+      url = "github:rhedgeco/yoink";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     rust-overlay = {

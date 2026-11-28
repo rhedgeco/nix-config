@@ -285,14 +285,18 @@
         ]
       },
       "locked": {
-        "path": "./inputs/yoink",
-        "type": "path"
+        "lastModified": 1785559643,
+        "narHash": "sha256-pSRk7KsN+eKxgdeaYCagkLbrm6CKaYFXw4QoiccS2L4=",
+        "owner": "rhedgeco",
+        "repo": "yoink",
+        "rev": "b668d524bde637204c7e53093c59bd6c733fb884",
+        "type": "github"
       },
       "original": {
-        "path": "./inputs/yoink",
-        "type": "path"
-      },
-      "parent": []
+        "owner": "rhedgeco",
+        "repo": "yoink",
+        "type": "github"
+      }
     }
   },
   "root": "root",
