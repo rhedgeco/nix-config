@@ -20,6 +20,7 @@
         persist = true;
         password = "ryan";
         includes = [
+          den.aspects.test
           den.aspects.local-bin
           den.aspects.keyring
           den.aspects.glade
