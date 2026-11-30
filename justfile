@@ -11,34 +11,34 @@ help:
 
 # updates the lockfile for this flake
 update *inputs:
-    nix flake update --flake '.?submodules=1' {{ inputs }}
+    nix flake update --flake . {{ inputs }}
     @echo -e "\033[1;32mUPDATE COMPLETE\033[0m"
 
 # checks every item in the flake for errors
 check:
-    nix flake check '.?submodules=1'
+    nix flake check .
     @echo -e "\033[1;32mALL CHECKS PASSED\033[0m"
 
-# opens a nix repl shell with the `target` flake loaded
-inspect target=".":
-    nix repl '{{ target }}?submodules=1'
+# opens a nix repl shell
+inspect:
+    nix repl .
 
 # builds the `host` configuration and launches it in a vm
 vm host=current_host *args:
-    nixos-rebuild --flake '.?submodules=1#{{ host }}' build-vm {{ args }}
+    nixos-rebuild --flake .#{{ host }} build-vm {{ args }}
     ./result/bin/run-*-vm
 
 # does a dry build of the `host` configuration (defaults to the current host)
 dry-build host=current_host *args:
-    nixos-rebuild --flake '.?submodules=1#{{ host }}' dry-build {{ args }}
+    nixos-rebuild --flake .#{{ host }} dry-build {{ args }}
 
 # builds and activates the `host` configuration (defaults to the current host)
 switch host=current_host:
-    sudo nixos-rebuild --flake '.?submodules=1#{{ host }}' switch
+    sudo nixos-rebuild --flake .#{{ host }} switch
 
 # builds and enables the `host` configuration for next boot (defaults to the current host)
 boot host=current_host:
-    sudo nixos-rebuild --flake '.?submodules=1#{{ host }}' boot
+    sudo nixos-rebuild --flake .#{{ host }} boot
     @gum confirm "Reboot Now?" --default="No"
     @reboot
 
