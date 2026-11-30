@@ -35,6 +35,7 @@
           den.aspects.yoink
           den.aspects.bittr
           den.aspects.zed
+          den.aspects.longshot
         ];
       };
     };
