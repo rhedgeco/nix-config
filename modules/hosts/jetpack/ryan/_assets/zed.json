@@ -1,12 +1,14 @@
 {
   "agent": {
     "default_model": {
-      "model": "claude-opus-4.8",
+      "effort": "high",
+      "enable_thinking": true,
+      "model": "claude-opus-5.5",
       "provider": "copilot_chat"
     },
     "dock": "right",
     "thread_summary_model": {
-      "model": "claude-sonnet-4.8",
+      "model": "claude-sonnet-5.5",
       "provider": "copilot_chat"
     }
   },
@@ -23,9 +25,7 @@
   },
   "buffer_font_size": 14,
   "file_types": {
-    "TOML": [
-      "**/*.yoink"
-    ]
+    "TOML": ["**/*.yoink"]
   },
   "format_on_save": "on",
   "git_panel": {
