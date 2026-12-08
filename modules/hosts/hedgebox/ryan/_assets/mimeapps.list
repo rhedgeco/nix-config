@@ -1,2 +1,3 @@
 [Default Applications]
 application/pdf=firefox.desktop
+video/mp4=firefox.desktop
