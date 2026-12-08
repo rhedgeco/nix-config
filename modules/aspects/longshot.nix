@@ -3,11 +3,11 @@
     { pkgs, ... }:
     let
       pname = "longshot";
-      version = "1.3.1";
+      version = "2.0.0";
 
       src = pkgs.fetchurl {
-        url = "https://git-cdn.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/download/v${version}/LongshotLauncher-v${version}-x86_64.AppImage";
-        hash = "sha256-pLXWNu9FUHjknBZ8iX7gcQ4Q3XrIC5QlLio3bDkh9UE=";
+        url = "https://git-cdn.magicbean.dev/MagicBeanDev/LongshotLauncher/releases/download/v${version}/LongshotLauncher-v${version}-linux-x64.AppImage";
+        hash = "sha256-UfkNqqV3TO3xodTsKa5Qd7SkJrd1W8JMYYbudxgJbog=";
       };
 
       appimageContents = pkgs.appimageTools.extract {
@@ -26,9 +26,6 @@
             --replace-fail 'Exec=LongshotLauncher' 'Exec=${pname}'
         '';
 
-        # self-contained .NET app; needs ICU for globalization support
-        extraPkgs = pkgs: [ pkgs.icu ];
-
         meta = {
           description = "A supported console game running natively on Windows & Linux, without emulation.";
           homepage = "https://longshot.magicbean.dev/";
@@ -40,6 +37,9 @@
     in
     {
       home.packages = [ longshot ];
-      persist.dirs = [ ".local/share/longshot" ];
+      persist.dirs = [
+        ".local/share/longshot"
+        ".cache/longshot"
+      ];
     };
 }
