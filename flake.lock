@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792111079,
-        "narHash": "sha256-sCqnnliud+EdJIB8Oa8eCyNOOZnN33+zo463E6Xx8iI=",
+        "lastModified": 1796714524,
+        "narHash": "sha256-Yfz+WgjgR87Mf4kWlDfSHw4amTaTg6YYAy9d71MPoB8=",
         "owner": "rhedgeco",
         "repo": "abitoads",
-        "rev": "ed0c231075305e0c12ae1ec346a61aa839a2de67",
+        "rev": "7227e2d56a6c065f1a945fdf529bc7531d9743a2",
         "type": "github"
       },
       "original": {
