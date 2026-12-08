@@ -18,6 +18,12 @@
           identityFile = "~/.ssh/id_ed25519_personal";
           identitiesOnly = true;
         };
+        "github-ford" = {
+          hostname = "github.com";
+          user = "git";
+          identityFile = "~/.ssh/id_ed25519_ford";
+          identitiesOnly = true;
+        };
       };
     };
 
