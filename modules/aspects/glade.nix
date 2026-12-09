@@ -54,7 +54,10 @@
 
       # set up vicinae
       den.vicinae = {
-        settings.opacity = 0.7;
+        settings = {
+          opacity = 0.7;
+          theme.dark.icon_theme = "Papirus-Dark";
+        };
         # useful extenstions in glade
         extensions.vicinae-store = [
           "power-profile"
