@@ -34,11 +34,11 @@ dry-build host=current_host *args:
 
 # builds and activates the `host` configuration (defaults to the current host)
 switch host=current_host:
-    sudo nixos-rebuild --flake .#{{ host }} switch
+    nixos-rebuild --flake .#{{ host }} switch --sudo
 
 # builds and enables the `host` configuration for next boot (defaults to the current host)
 boot host=current_host:
-    sudo nixos-rebuild --flake .#{{ host }} boot
+    nixos-rebuild --flake .#{{ host }} boot --sudo
     @gum confirm "Reboot Now?" --default="No"
     @reboot
 
