@@ -1,4 +1,4 @@
-{ den, ... }: {
+{ den, rhedgeco, ... }: {
   den.hosts.x86_64-linux = {
     jetpack = {
       persist = "/persist";
@@ -22,7 +22,7 @@
         includes = [
           den.aspects.local-bin
           den.aspects.keyring
-          den.aspects.glade
+          rhedgeco.glade
           den.aspects.network
           den.aspects.fishy
           den.aspects.docker

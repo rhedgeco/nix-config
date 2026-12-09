@@ -5,7 +5,7 @@
   ...
 }:
 {
-  den.aspects.glade = {
+  rhedgeco.glade = {
     includes = [
       den.aspects.niri # window manager
       den.aspects.noctalia # desktop shell
