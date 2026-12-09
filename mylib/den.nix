@@ -16,6 +16,6 @@
       modules = [ modules ];
     }).config.flake
     // {
-      inherit mylib;
+      lib = mylib;
     };
 }
