@@ -14,5 +14,8 @@
     (lib.evalModules {
       specialArgs = { inherit mylib inputs; };
       modules = [ modules ];
-    }).config.flake;
+    }).config.flake
+    // {
+      inherit mylib;
+    };
 }
