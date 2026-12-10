@@ -36,6 +36,7 @@
           den.aspects.bittr
           den.aspects.zed
           den.aspects.longshot
+          den.aspects.slack
         ];
       };
     };

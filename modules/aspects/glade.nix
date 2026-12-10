@@ -74,6 +74,7 @@
         extraPortals = with pkgs; [
           xdg-desktop-portal-gnome # Recommended backend for Niri screencasting
           xdg-desktop-portal-gtk # Standard fallback for file pickers/dialogs
+          xdg-desktop-portal-wlr # some apps may still expect wlr portals
         ];
 
         # Map portal implementations specifically for Niri

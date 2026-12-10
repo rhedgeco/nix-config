@@ -27,6 +27,7 @@
           den.aspects.yoink
           den.aspects.zed
           den.aspects.minicom
+          den.aspects.slack
         ];
       };
     };
